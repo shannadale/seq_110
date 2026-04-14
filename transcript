@@ -1,0 +1,30 @@
+# Compile of seq_110.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:42:03 on Apr 14,2026
+# Loading work.testbench
+# ** Error: (vsim-3033) Instantiation of 'seq_101' failed. The design unit was not found.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench File: C:/Users/Shanna Dale/Desktop/3rd_sem/seq_110/testbench.v Line: 12
+#         Searched libraries:
+#             C:/Users/Shanna Dale/Desktop/3rd_sem/seq_110/work
+# Error loading design
+# End time: 11:42:04 on Apr 14,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 8
+# Compile of seq_110.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 11:42:39 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_110
+add wave -position insertpoint sim:/testbench/*
+run
+quit -sim
+# End time: 11:43:28 on Apr 14,2026, Elapsed time: 0:00:49
+# Errors: 0, Warnings: 2
+# Compile of seq_110.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
